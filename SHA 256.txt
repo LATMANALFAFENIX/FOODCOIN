@@ -1,0 +1,7 @@
+const { createHash } = require('node:crypto');
+
+function generarHash(bloque) {
+  return createHash('sha256')
+    .update(JSON.stringify(bloque))
+    .digest('hex');
+}
