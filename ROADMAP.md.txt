@@ -1,0 +1,22 @@
+## 🗺️ Hoja de Ruta (Roadmap)
+
+### Fase 1: Cimiento Técnico (Q3 2026)
+- [x] Lanzamiento del Repositorio en GitHub.
+- [ ] Implementación de validación automática de la cadena (isChainValid).
+- [ ] Desarrollo de la API REST para el registro de transacciones alimentarias.
+- [ ] Configuración de la dificultad de minado inicial (Proof of Work).
+
+### Fase 2: Red y Conectividad (Q4 2026)
+- [ ] Implementación de comunicación entre nodos P2P (Peer-to-Peer).
+- [ ] Desarrollo de Smart Contracts para la entrega confirmada de suministros.
+- [ ] Creación de un Dashboard básico para visualizar el flujo de alimentos en tiempo real.
+
+### Fase 3: Impacto Social y Trazabilidad (2027)
+- [ ] Integración con sensores IoT para monitorear calidad de alimentos frescos.
+- [ ] Lanzamiento de la App Móvil para pequeños productores y centros de acopio.
+- [ ] Alianzas con bancos de alimentos para canalizar excedentes mediante FoodCoin.
+
+### Fase 4: Escalabilidad Global (2028+)
+- [ ] Descentralización total de la gobernanza de la red.
+- [ ] Implementación de soluciones de Capa 2 para reducir costos de transacción.
+- [ ] Meta final: Erradicar el hambre mundial mediante transparencia total.

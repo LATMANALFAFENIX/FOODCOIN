@@ -1,0 +1,22 @@
+{
+  "name": "foodcoin-blockchain",
+  "version": "1.0.0",
+  "description": "Blockchain descentralizada para garantizar la seguridad alimentaria global.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "blockchain",
+    "food-security",
+    "sha",
+    "social-impact",
+    "open-source"
+  ],
+  "author": "LATMANALFAFENIX",
+  "license": "MIT",
+  "dependencies": {
+    "crypto": "^1.0.1"
+  }
+}
